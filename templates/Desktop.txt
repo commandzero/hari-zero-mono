@@ -1,0 +1,24 @@
+Hari Zero Mono  /  Desktop
+An independent variant of Hari Mono v1.1.0 by Vimal Hari.
+Source: https://github.com/zorinto/hari-mono/releases/tag/v1.1.0
+Based on the unhinted faces in HariMono.zip. No Nerd Fonts patch.
+
+Revision 1.104 maps U+0030 to a modified zero.VS01 with a centered slash
+at 57.21 degrees in Regular and 47.04 degrees in Italic. Bold uses
+57.53 degrees and Bold Italic uses 47.34 degrees. Medium and SemiBold
+use intermediate angles.
+The outer contour and spacing are unchanged.
+Family, full, unique and PostScript names were updated. Other character
+mappings, outlines and advances are unchanged. Keep LICENSE with the fonts.
+
+Install Regular, Italic, Bold and BoldItalic for pxvt. Medium and SemiBold
+and their italics are optional. Restart pxvt and select TrueType and
+Hari Zero Mono, or put these settings in your pxvt.yaml file:
+
+font_type: truetype
+font: Hari Zero Mono
+font_size: 14pt
+
+Powerline separators and the branch symbol are built in. For additional
+prompt icons, install a separate fallback such as Symbols Nerd Font Mono
+from https://www.nerdfonts.com/font-downloads and restart pxvt on macOS.

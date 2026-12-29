@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hari Zero Mono · Type specimen</title>
+<link rel="stylesheet" href="hari-zero-mono.css">
+<style>
+:root {color-scheme:light dark; font:16px/1.55 system-ui; color:light-dark(#102132,#e6ecf5);background:light-dark(#f7f9fc,#0e141c)}
+body{max-width:58rem;margin:5vh auto;padding:0 5%}
+h1,pre,output{font-family:"Hari Zero Mono",monospace}
+h1{font-size:clamp(28px,5vw,54px);margin:0 0 12px;line-height:1.2}
+header,section,aside{padding:18px 0;border-bottom:1px solid #8195aa55}
+form,label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+form{gap:24px} select,input{font:inherit;accent-color:#269f8d}
+pre{font-size:20px;margin:0;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+small,output,b{color:light-dark(#126458,#71d8c6)}small{display:block;margin-bottom:12px;font-weight:600}
+</style>
+<header><small>WEB SPECIMEN   /   WOFF2</small><h1>Hari Zero Mono</h1>
+<form onsubmit="return false">
+<label>Size <input type="range" value="20" min="10" max="64" id="sz"><output id="val">20 px</output></label>
+<label>Weight <select id="wt"><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semibold</option><option value="700">Bold</option></select></label>
+<label><input type="checkbox" id="it"> Italic</label></form></header>
+<section><small>EDITABLE SAMPLE</small>
+<pre contenteditable="true" spellcheck="false">fn main() {
+    let id = 0x01_FF;
+    println!("Hello, world! {id}");
+}
+
+// user@host:~/src  09:10:00  [OK]</pre></section>
+<section><small>PRINTABLE ASCII</small>
+<pre>0O o0  1Il|  2Z  5S  6G  8B  9g  Ww  @
+0123456789
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+!"#$%&amp;'()*+,-./:;&lt;=&gt;?@[\]^_`{|}~</pre></section>
+<aside id="status" role="status">Loading font…</aside>
+<script>
+const get=id=>document.getElementById(id);
+async function apply(){
+ const size=get('sz').value+'px',weight=get('wt').value,style=get('it').checked?'italic':'normal';
+ get('val').value=get('sz').value+' px';
+ document.querySelectorAll('pre').forEach(p=>Object.assign(p.style,{fontSize:size,fontWeight:weight,fontStyle:style}));
+ try {const fonts=await document.fonts.load(style+' '+weight+' '+size+' "Hari Zero Mono"');
+ if(!fonts.length)throw Error();get('status').textContent='Hari Zero Mono loaded · '+weight+' '+style}
+ catch{get('status').textContent='Font failed to load. Check that the stylesheet and WOFF2 files are served together.'}
+}
+document.querySelector('form').oninput=apply;apply();
+</script></html>

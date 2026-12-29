@@ -1,0 +1,23 @@
+Hari Zero Mono  /  Web
+An independent variant of Hari Mono v1.1.0 by Vimal Hari.
+Source: https://github.com/zorinto/hari-mono/releases/tag/v1.1.0
+Based on HariMono-Web.zip. This edition omits the Nerd Font icon patch.
+
+Revision 1.104 maps U+0030 to a modified zero.VS01 with a centered slash
+at 57.21 degrees in Regular and 47.04 degrees in Italic. Bold uses
+57.53 degrees and Bold Italic uses 47.34 degrees. Medium and SemiBold
+use intermediate angles.
+The outer contour and spacing are unchanged.
+Family, full, unique and PostScript names were updated. Other character
+mappings, outlines and advances are unchanged. Keep LICENSE with the fonts.
+
+Open specimen.html to try the fonts. For deployment, serve the WOFF2
+files and hari-zero-mono.css from the same folder. Link the stylesheet
+in the document head and set the font on your intended elements.
+
+<link rel="stylesheet" href="/fonts/hari-zero-mono.css">
+
+pre, code, kbd, samp {
+  font-family: "Hari Zero Mono", ui-monospace, monospace;
+  line-height: 1.5;
+}

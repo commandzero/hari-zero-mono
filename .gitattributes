@@ -1,0 +1,5 @@
+# Preserve upstream license files byte for byte, including CRLF.
+LICENSE -text
+*.woff2 binary
+*.ttf binary
+*.zip binary
